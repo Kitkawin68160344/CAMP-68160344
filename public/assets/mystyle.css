@@ -1,5 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
 h1{
-    color :cyan;
+   font-family: 'Anton';/*เปลี่ยน font ชื่ออยู่ที่ลิงค์*/
+    color : red;
+
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
 }

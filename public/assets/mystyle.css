@@ -1,6 +1,6 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Noto+Sans+Devanagari:wght@100..900&display=swap');
 
-h1{
-    font-family: Noto Sans Devanagari ;
+h1 {
+  font-family: 'Noto Sans Devanagari', sans-serif;
 }
